@@ -2993,6 +2993,54 @@
    "voice": "lib-lukas",
    "voice_id": "wSqOdjeNqDrHcoK0zorF",
    "text": "[excited] The pony is happy! Let's ride!"
+  },
+  {
+   "file": "friend-pony-pickup",
+   "type": "tts",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 1.0
+   },
+   "voice": "lib-lukas",
+   "voice_id": "wSqOdjeNqDrHcoK0zorF",
+   "text": "[cheerful] Pick up!"
+  },
+  {
+   "file": "friend-pony-yes",
+   "type": "tts",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 1.0
+   },
+   "voice": "lib-lukas",
+   "voice_id": "wSqOdjeNqDrHcoK0zorF",
+   "text": "[excited] Yes!"
+  },
+  {
+   "file": "friend-pony-great",
+   "type": "tts",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 1.0
+   },
+   "voice": "lib-lukas",
+   "voice_id": "wSqOdjeNqDrHcoK0zorF",
+   "text": "[happy] Great!"
+  },
+  {
+   "file": "friend-pony-yay",
+   "type": "tts",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 1.0
+   },
+   "voice": "lib-lukas",
+   "voice_id": "wSqOdjeNqDrHcoK0zorF",
+   "text": "[excited] Yay!"
   }
  ]
 }
