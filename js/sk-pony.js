@@ -6,7 +6,7 @@
    בסוף הפוני שבע, קם, הנינג'ות עולות על הגב והוא דוהר הלאה.   נבנה על sketchkit.js. */
 
 const PN = { scale: 1.3, tree: 25, fx: 33, px: 64, nAp: 18, fAp: 30, rounds: 3, quiet: 5,
-  praise: ['Yes! Well done!', 'Super ninja!', 'Great job!'], fast: 'Wow, you are fast!' };
+  praise: ['Yes!', 'Great!'] };                                                 // מעט מילים: הילד צריך לשמוע בעיקר את PICK UP
 const PN_LOOKS = {                                                                   // אפשרויות עיצוב לפוני
   caramel: { coat: '#d39b5f', dark: '#b97c43', light: '#f1cf9f', mane: '#7a3f22', mane2: '#9a5430', hoof: '#4a3226', eye: '#2a1a12', eyes: 'puppy' },
   cream:   { coat: '#f6ead8', dark: '#dcc6a8', light: '#fffaf0', mane: '#e879a6', mane2: '#f5a3c4', hoof: '#8b6b5a', eye: '#3b2a4a', eyes: 'puppy' },
@@ -187,24 +187,24 @@ kxScene({
     S.lineT += dt; const now = performance.now() / 1000, o = S.o;
     if (S.fly && now - S.fly.t0 >= 0.6) { S.fly = null; S.eatT = now; S.ate = 0; sfx('pop'); }          // התפוח נחת ליד הפוני – הוא מתכופף לאכול
     if (!S.ate && now - S.eatT > 1.4) { S.ate = 1; S.fed++; S.heartT = now; }
-    if (S.p === 'look') { if (S.t > 0.3 && !S.line) pnSay(S, 'The pony is hungry!'); if (S.t > 2.4) { kxP(S, 'shake'); pnSay(S, 'Shake, shake!'); } }
+    if (S.p === 'look') { if (S.t > 1.6 && !S.line) pnSay(S, "I'll shake the tree, and you pick up the apples!"); if (S.t > 5.0) { kxP(S, 'shake'); sfx('whoosh'); } }   // ענן המחשבה והבטן המקרקרת מספרים שהפוני רעב; משפט אחד שמחלק תפקידים
     else if (S.p === 'shake') {                                                  // החבר מנער – תפוח נופל
       if (S.t > 0.7 && !S.ap) { S.ap = { x: S.demo ? PN.fAp : PN.nAp, sx: PN.tree + (S.demo ? 5 : -6), t0: S.t }; sfx('whoosh'); }
-      if (S.t > 1.7) { kxP(S, S.demo ? 'fpick' : 'turnIn'); if (S.demo) pnSay(S, 'I pick up the apple!'); }
+      if (S.t > 1.7) kxP(S, S.demo ? 'fpick' : 'turnIn');
     }
     else if (S.p === 'fpick') {
-      if (S.t > 0.45 && S.ap) { S.ap = null; S.hold = 1; }
+      if (S.t > 0.45 && S.ap) { S.ap = null; S.hold = 1; pnSay(S, 'Pick up!'); }   // החבר אומר רק את המילה עצמה
       if (S.t > 1.3) S.fFace = 1;                                                // מסתובב אל הפוני
       if (S.t > 1.75 && S.hold) { S.hold = 0; pnFly(S, S.fHand, now); }
-      if (S.t > 4.4) { S.demo = false; S.fFace = -1; kxP(S, 'shake'); pnSay(S, S.round === 0 ? 'Shake, shake!' : 'Shake!'); }
+      if (S.t > 4.4) { S.demo = false; S.fFace = -1; kxP(S, 'shake'); sfx('whoosh'); }
     }
-    else if (S.p === 'turnIn') { kxP(S, 'turn'); S.wait = 0; pnSay(S, S.round === 0 ? 'Your turn! Say pick up!' : S.round === 1 ? 'Another one!' : 'What do we say?'); }
+    else if (S.p === 'turnIn') { kxP(S, 'turn'); S.wait = 0; }                  // תור הילד: החבר רק מצביע ומסתכל
     else if (S.p === 'turn') { S.wait += dt; if (S.wait > PN.quiet) { kxP(S, 'redemo'); pnSay(S, 'Pick... up!'); } }
     else if (S.p === 'redemo') { if (S.t > 2.4) { kxP(S, 'turn'); S.wait = 0; } }
     else if (S.p === 'npick') {
       if (S.t > 0.35 && S.ap) { S.ap = null; S.hold = 1; }
       if (S.t > 1.15 && S.hold) { S.hold = 0; pnFly(S, S.nHand, now); }
-      if (S.t > 4.0) { S.round++; if (S.round < PN.rounds) { kxP(S, 'shake'); pnSay(S, 'Shake, shake!'); } else { kxP(S, 'full'); pnSay(S, 'The pony is happy! Let’s ride!'); } }
+      if (S.t > 4.0) { S.round++; if (S.round < PN.rounds) { kxP(S, 'shake'); sfx('whoosh'); } else { kxP(S, 'full'); pnSay(S, 'Yay!'); } }
     }
     else if (S.p === 'full') {                                                   // הפוני קם ומסתובב לדרך
       S.ponyUp = Math.min(1, S.t / 1.0); if (S.t > 1.3) S.ponyFace = 1;
@@ -226,8 +226,7 @@ kxScene({
   cmd(S, w) {
     if (S.p !== 'turn' && S.p !== 'redemo') return;
     if (w !== 'pick up') { floatText(S.o.x + S.nx, GROUND - 22, w.toUpperCase() + '?', '#dc2626'); kxP(S, 'redemo'); pnSay(S, 'Pick... up!'); return; }
-    const fast = S.p === 'turn' && S.t < 2.2;
-    let line; if (fast && S.round > 0 && !S.saidFast) { line = PN.fast; S.saidFast = 1; } else { let i; do { i = Math.floor(Math.random() * PN.praise.length); } while (i === S.lastPraise); S.lastPraise = i; line = PN.praise[i]; }
+    const line = PN.praise[S.round % PN.praise.length];
     kxOk(S, w); kxP(S, 'npick'); pnSay(S, line); sfx('pop');
   },
   draw(o, S) {
@@ -246,6 +245,9 @@ kxScene({
       pnMeter(o.x + PN.px + 2, g - 16, S.fed);
     }
     if (S) pnHearts(pony.mouth[0] + 1, pony.mouth[1] - 4, S.heartT, now);
+    if (S && S.fed === 0 && (S.p === 'look' || S.p === 'shake' || S.p === 'fpick') && (now % 1.4) < 0.8) {   // הבטן מקרקרת: גלים קטנים ליד הבטן
+      const k = (now % 1.4) / 0.8, bx = o.x + PN.px + 2, by = g - 2.5; ctx.strokeStyle = 'rgba(120,70,30,' + (0.7 * (1 - k)) + ')'; ctx.lineWidth = 0.35; ctx.lineCap = 'round';
+      for (let i = 0; i < 3; i++) { const yy = by + i * 1.1 - 1, xx = bx + 1 + k * 2.5; ctx.beginPath(); ctx.moveTo(xx, yy); ctx.quadraticCurveTo(xx + 0.6, yy - 0.5, xx + 1.2, yy); ctx.quadraticCurveTo(xx + 1.8, yy + 0.5, xx + 2.4, yy); ctx.stroke(); } }
     // החבר
     const fx = o.x + PN.fx; let P = poseIdle(now + 0.4), fh = 0, fxx = fx, ff = S ? S.fFace : -1;
     if (!S || S.p === 'look') { if (S && S.t > 0.4) { ff = 1; P.arms = [P.arms[0], [1.3, 1.5]]; } }                       // מצביע על הפוני
