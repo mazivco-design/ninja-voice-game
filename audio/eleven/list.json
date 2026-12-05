@@ -3053,6 +3053,60 @@
    "voice": "lib-lukas",
    "voice_id": "wSqOdjeNqDrHcoK0zorF",
    "text": "[cheerful] I'll shake the tree, and you pick up the apples!"
+  },
+  {
+   "file": "friend-mk-ouch",
+   "type": "tts",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 1.0
+   },
+   "voice": "lib-lukas",
+   "voice_id": "wSqOdjeNqDrHcoK0zorF",
+   "text": "[annoyed] Ouch! Hey, stop doing that!"
+  },
+  {
+   "file": "friend-mk-down",
+   "type": "tts",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 1.0
+   },
+   "voice": "lib-lukas",
+   "voice_id": "wSqOdjeNqDrHcoK0zorF",
+   "text": "[urgent] Down!"
+  },
+  {
+   "file": "friend-mk-first",
+   "type": "tts",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 1.0
+   },
+   "voice": "lib-lukas",
+   "voice_id": "wSqOdjeNqDrHcoK0zorF",
+   "text": "[gentle] First pick up!"
+  },
+  {
+   "file": "friend-mk-gone",
+   "type": "tts",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 1.0
+   },
+   "voice": "lib-lukas",
+   "voice_id": "wSqOdjeNqDrHcoK0zorF",
+   "text": "[happy] Great! They're gone!"
+  },
+  {
+   "file": "sfx-monkey-laugh",
+   "type": "sfx",
+   "text": "cartoon monkey laughing, playful ooh ooh aah aah chatter, short, kids game",
+   "seconds": 1.5
   }
  ]
 }
