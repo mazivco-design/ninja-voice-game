@@ -43,6 +43,7 @@ function renderMenu() {
   $('stages').innerHTML = '';
   WORDS.map(w => lessonIdx(w)).filter(i => i >= 0).forEach(i => {                // לפי סדר המסע (השלבים עצמם לא זזים – הכוכבים נשמרים)
     const s = STAGES[i];
+    if (isOff(s.words[0])) return;                                                // שלב שבוטל בדשבורד – לא מופיע בכלל
     const w = s.words[0], dev = isDev(w), unlocked = dev || open.includes(w), got = stars[i] || 0;   // שלב בפיתוח – תמיד פתוח, ומסומן
     if (dev && !showDev) return;                                                  // שלבים בפיתוח – רק לבודק, באזור נפרד
 
@@ -66,6 +67,7 @@ function renderMenu() {
   $('shopBtnCoins').textContent = isTester() ? '∞' : coinsNow();
   $('orderBtn').classList.toggle('hide', !isTester());
   $('coinAdmBtn').classList.toggle('hide', !isTester());
+  $('dashBtn').classList.toggle('hide', !isTester());
 }
 $('jGo').onclick = continueJourney;
 $('jRestart').onclick = () => play('journey', 0);

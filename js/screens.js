@@ -7,7 +7,7 @@
    ============================================================ */
 let managing = false, editing = null, editColor = COLORS[0], delArmed = false, delTimer = null;
 
-function hideAllOverlays() { ['menu', 'over', 'editP', 'dict', 'players', 'pause', 'lab', 'freePick', 'shop', 'orderPick'].forEach(id => $(id).classList.remove('show')); }
+function hideAllOverlays() { ['menu', 'over', 'editP', 'dict', 'players', 'pause', 'lab', 'freePick', 'shop', 'orderPick', 'dash'].forEach(id => $(id).classList.remove('show')); }
 
 function showPlayers() {
   state = 'menu';
@@ -157,6 +157,7 @@ function renderDict() {
   const grid = $('wordGrid');
   grid.innerHTML = '';
   WORDS.forEach(w => {
+    if (isOff(w)) return;                                                       // שלב שבוטל בדשבורד
     const b = document.createElement('button');
     b.className = 'word'; b.dataset.w = w;
     b.innerHTML = '<span class="ic">' + WORD_ICON[w] + '</span>' + w.toUpperCase();

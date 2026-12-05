@@ -14,7 +14,18 @@ const WORDS_DEFAULT = WORDS.slice();
 // שלבים בפיתוח (2026-11-16, לבקשת זיו): פתוחים תמיד באימון ומסומנים 🚧, אבל לא מופיעים במסע.
 // התחנה שלהם במסע נשארת (המספרים לא זזים וההתקדמות השמורה לא נפגעת) – פשוט עוברים בה בלי שיעור. מוכן? מוציאים מהרשימה
 const DEV_WORDS = ['boar', 'bike', 'wolves', 'troll', 'apples', 'snowball', 'kite', 'hideseek', 'bandit', 'cliffdive', 'heights', 'skyroad', 'daruma', 'fair', 'pillow', 'dragonfeed', 'simondrum', 'fruitcut', 'lanerun', 'tugwar', 'jumprope', 'portalfly', 'portalriver', 'iceslide', 'stacker', 'cannonaim', 'dojocopy', 'molewhack', 'ponyfeed'];
-function isDev(w) { return DEV_WORDS.includes(w); }
+// שלבים מבוטלים (דשבורד הבודק, 2026-12-05): לא מופיעים במשחק בכלל – לא באימון, לא במסע, לא במיקס ולא במסך המילים.
+// התחנה שלהם במסע נשארת ועוברים בה בלי שיעור, בדיוק כמו בשלב בפיתוח – כך ההתקדמות השמורה לא נפגעת.
+// OFF_WORDS = מה שזיו ביטל ושלח לקלוד (נכנס לקוד, עובד בכל המכשירים). הבחירה בדשבורד (ninjaVoice_dash) גוברת עליו.
+const OFF_WORDS = [];
+let _dashRaw = null, _dashS = {};
+function dashStages() {                                                        // { word: { r: 0–5, n: 'note', off: true/false } }
+  let raw = null; try { raw = localStorage.getItem('ninjaVoice_dash'); } catch (e) {}
+  if (raw !== _dashRaw) { _dashRaw = raw; try { const d = JSON.parse(raw || 'null'); _dashS = d && d.s ? d.s : {}; } catch (e) { _dashS = {}; } }
+  return _dashS;
+}
+function isOff(w) { const e = dashStages()[w]; return e && typeof e.off === 'boolean' ? e.off : OFF_WORDS.includes(w); }
+function isDev(w) { return DEV_WORDS.includes(w) || isOff(w); }                // מבוטל מתנהג במסע כמו שלב בפיתוח
 (function applyWordOrder() {
   try {
     const ord = JSON.parse(localStorage.getItem('ninjaVoice_wordOrder') || 'null');

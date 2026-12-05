@@ -398,3 +398,38 @@ canvas { display: block; width: 100%; height: 100%; }
 
 /* שורת הכפתורים (Free mix / Shop / Words) נשארת תמיד גלויה בתחתית התפריט, גם כשצריך לגלול */
 #menu .menuRow { position: sticky; bottom: 0; background: #fff; padding-top: 8px; padding-bottom: 2px; z-index: 2; }
+
+/* 📋 לוח מצב המשחק (בודק בלבד) – js/dashboard.js */
+.panel.dashPanel { width: min(900px, 100%); display: flex; flex-direction: column; text-align: left; }
+.dashPanel h2 { text-align: center; }
+.dashSum { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 4px 0 8px; }
+.dashSum .chip { font: 800 13px system-ui, sans-serif; padding: 4px 10px; border-radius: 999px; background: #f1f5f9; color: #334155; }
+.dashSum .chip.journey, .drow .pill.journey { background: #e0e7ff; color: #3730a3; }
+.dashSum .chip.dev, .drow .pill.dev { background: #fef3c7; color: #92400e; }
+.dashSum .chip.off, .drow .pill.off { background: #e2e8f0; color: #475569; }
+.dashTabs { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-bottom: 8px; }
+.dashTabs .dtab { border: 2px solid #cbd5e1; background: #fff; color: #334155; border-radius: 10px; padding: 5px 12px; font: 800 14px system-ui, sans-serif; }
+.dashTabs .dtab.on { background: #2c4a7c; border-color: #2c4a7c; color: #fff; }
+#dashList { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain;
+            max-height: min(58vh, 640px); display: flex; flex-direction: column; gap: 6px; padding-right: 2px; }
+.drow { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 8px 10px; display: flex; flex-direction: column; gap: 6px; }
+.drow.dev { background: #fffbeb; border-color: #fde68a; }
+.drow.off { background: #f1f5f9; opacity: .75; }
+.drow .dmain { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.drow .dno { width: 26px; text-align: right; font: 800 13px system-ui; color: #64748b; font-variant-numeric: tabular-nums; flex: none; }
+.drow .dico { font-size: 22px; width: 30px; text-align: center; flex: none; }
+.drow .dname { flex: 1; min-width: 180px; font: 15px system-ui, sans-serif; color: #1e293b; }
+.drow .pill { font-size: 11px; font-weight: 800; padding: 2px 8px; border-radius: 999px; margin-left: 4px; white-space: nowrap; }
+.drow .dhint { font-size: 12px; color: #64748b; margin-top: 1px; }
+.drow .dkids { display: flex; flex-wrap: wrap; gap: 4px 10px; margin-top: 3px; font-size: 12px; font-weight: 700; color: #b45309; }
+.drow .dkids i { font-style: normal; color: #cbd5e1; }
+.drow .dctl { display: flex; align-items: center; gap: 8px; flex: none; margin-left: auto; }
+.drow .rate { display: flex; }
+.drow .rs { border: 0; background: none; font-size: 24px; line-height: 1; padding: 2px 1px; color: #cbd5e1; }
+.drow .rs.on { color: #e9b949; }
+.drow .tgl { border: 2px solid #94a3b8; background: #fff; color: #334155; border-radius: 10px; padding: 6px 10px; font: 800 13px system-ui; white-space: nowrap; }
+.drow .tgl:disabled { opacity: .35; }
+.drow.off .tgl { border-color: #2c4a7c; background: #2c4a7c; color: #fff; }
+.drow .dnote { width: 100%; border: 1px solid #cbd5e1; border-radius: 8px; padding: 6px 9px; font: 14px system-ui, sans-serif; color: #1e293b; background: #fff; }
+.dashMsg { text-align: center; font-weight: 800; color: #15803d !important; min-height: 1.3em; margin-top: 6px; }
+.dashEmpty { text-align: center; padding: 20px 0; }
