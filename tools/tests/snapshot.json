@@ -545,10 +545,18 @@
  },
  "easy / PONY": {
   "end": "PONY – done!",
-  "sec": 46.48,
+  "sec": 49.08,
   "hits": 0,
   "score": 1,
-  "hash": 1694013642,
+  "hash": 1796227335,
+  "phases": ""
+ },
+ "easy / MONKEY": {
+  "end": "MONKEY – done!",
+  "sec": 62.58,
+  "hits": 0,
+  "score": 1,
+  "hash": 1600487813,
   "phases": ""
  },
  "medium / JUMP": {
@@ -1097,10 +1105,18 @@
  },
  "medium / PONY": {
   "end": "PONY – done!",
-  "sec": 45.28,
+  "sec": 47.88,
   "hits": 0,
   "score": 1,
-  "hash": 150393160,
+  "hash": 1729628915,
+  "phases": ""
+ },
+ "medium / MONKEY": {
+  "end": "MONKEY – done!",
+  "sec": 60.27,
+  "hits": 0,
+  "score": 1,
+  "hash": 1401835898,
   "phases": ""
  },
  "hard / JUMP": {
@@ -1649,10 +1665,18 @@
  },
  "hard / PONY": {
   "end": "PONY – done!",
-  "sec": 44.9,
+  "sec": 47.5,
   "hits": 0,
   "score": 1,
-  "hash": 3191167617,
+  "hash": 4090496896,
+  "phases": ""
+ },
+ "hard / MONKEY": {
+  "end": "MONKEY – done!",
+  "sec": 59.15,
+  "hits": 0,
+  "score": 1,
+  "hash": 622238144,
   "phases": ""
  },
  "journey 0+3 / easy": {
@@ -1682,76 +1706,76 @@
   "hash": 1347167892,
   "phases": ""
  },
- "journey 29+2 / easy": {
+ "journey 30+2 / easy": {
   "state": "play",
-  "station": 31,
-  "sec": 532.12,
+  "station": 32,
+  "sec": 659.72,
   "hits": 0,
-  "score": 674,
-  "hash": 1532266244,
-  "phases": "lift:atRock > lift:lifting > boat:jumpWait > boat:board > boat:row > boat:fishAsk > boat:fCast > boat:throwWait > boat:cast > boat:float > boat:bite > boat:fight > boat:reel > boat:caught > boat:row > boat:fishAsk > boat:fCast > boat:throwWait > boat:cast > boat:float > boat:bite > boat:fight > boat:reel > boat:caught > boat:row > boat:land > gust:storm > gust:calm > gust:back > gust:done > mud:sink > mud:helpWait > mud:help > mud:come > mud:ready > mud:throw > mud:fly > mud:dangle > mud:caught > mud:tug > mud:pull > mud:thanks > rope:wait > rope:hang > rope:land > rope:done > duel:enter > duel:face > duel:win > ride:mount > ride:takeoff > ride:fly > ride:land > ride:leave > duel:enter > duel:face > duel:win > ride:mount > ride:takeoff > ride:fly > ride:land > ride:leave > cart:watch > cart:ask > cart:yesWait > cart:nod > cart:step > cart:count > cart:push > cart:count > cart:push > cart:count > cart:push > cart:kidIn > cart:jumpWait > cart:board > cart:ride > cart:roll > cart:out > cart:kidOut > cart:five > cart:thanks > cart:byeK > rope:wait > rope:hang > rope:land > rope:done > lift:atRock > lift:lifting > lift:carry > lift:atTarget > lift:placing > lift:climb > lift:onRock > lift:jumping > jet:find > jet:pick > jet:hold > jet:put > jet:empty > jet:fuelPick > jet:fuelPour > jet:wear > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:hover > jet:land > jet:drop > boat:step > boat:wait > boat:push > boat:friendIn > boat:jumpWait > boat:board > boat:row > boat:land > boat:farewell > mud:sink > mud:helpWait > mud:help > mud:come > mud:ready > mud:throw > mud:fly > mud:dangle > mud:caught > mud:tug > mud:pull > mud:thanks"
+  "score": 755,
+  "hash": 2017645771,
+  "phases": "boat:step > boat:wait > boat:push > boat:friendIn > boat:jumpWait > boat:board > boat:row > boat:land > boat:farewell > rope:wait > rope:hang > rope:land > rope:done > mud:sink > mud:helpWait > mud:help > mud:come > mud:ready > mud:throw > mud:fly > mud:dangle > mud:caught > mud:tug > mud:pull > mud:thanks > jet:find > jet:pick > jet:hold > jet:put > jet:empty > jet:fuelPick > jet:fuelPour > jet:wear > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:hover > jet:land > jet:drop > lift:atRock > lift:lifting > ride:mount > ride:takeoff > ride:fly > ride:land > ride:leave > gust:storm > gust:calm > gust:back > gust:done > duel:enter > duel:face > duel:win > cart:watch > cart:ask > cart:yesWait > cart:nod > cart:step > cart:count > cart:push > cart:count > cart:push > cart:count > cart:push > cart:kidIn > cart:jumpWait > cart:board > cart:ride > cart:roll > cart:out > cart:kidOut > cart:five > cart:thanks > cart:byeK > gust:storm > gust:calm > gust:back > gust:done > boat:jumpWait > boat:board > boat:row > boat:fishAsk > boat:fCast > boat:throwWait > boat:cast > boat:float > boat:bite > boat:fight > boat:reel > boat:caught > boat:row > boat:fishAsk > boat:fCast > boat:throwWait > boat:cast > boat:float > boat:bite > boat:fight > boat:reel > boat:caught > boat:row > boat:land > jet:find > jet:pick > jet:hold > jet:put > jet:empty > jet:fuelPick > jet:fuelPour > jet:wear > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:hover > jet:land > jet:drop > duel:enter > duel:face > duel:win > merchant:ask > merchant:choose > merchant:give > merchant:walk > merchant:open > merchant:done > mud:sink > mud:helpWait > mud:help > mud:come > mud:ready > mud:throw > mud:fly > mud:dangle > mud:caught > mud:tug > mud:pull > mud:thanks > boat:step > boat:wait > boat:push > boat:friendIn > boat:jumpWait > boat:board > boat:row > boat:land > boat:farewell > rope:wait > rope:hang > rope:land > rope:done > ride:mount > ride:takeoff > ride:fly > ride:land > ride:leave"
  },
- "journey 29+2 / medium": {
+ "journey 30+2 / medium": {
   "state": "play",
-  "station": 31,
-  "sec": 544.42,
+  "station": 32,
+  "sec": 511.17,
   "hits": 0,
-  "score": 733,
-  "hash": 1237808125,
-  "phases": "lift:atRock > lift:lifting > boat:jumpWait > boat:board > boat:row > boat:fishAsk > boat:fCast > boat:throwWait > boat:cast > boat:float > boat:bite > boat:fight > boat:reel > boat:caught > boat:row > boat:fishAsk > boat:fCast > boat:throwWait > boat:cast > boat:float > boat:bite > boat:fight > boat:reel > boat:caught > boat:row > boat:land > gust:storm > gust:calm > gust:back > gust:done > mud:sink > mud:helpWait > mud:help > mud:come > mud:ready > mud:throw > mud:fly > mud:dangle > mud:caught > mud:tug > mud:pull > mud:thanks > rope:wait > rope:hang > rope:land > rope:done > duel:enter > duel:face > duel:win > ride:mount > ride:takeoff > ride:fly > ride:land > ride:leave > boat:step > boat:wait > boat:push > boat:friendIn > boat:jumpWait > boat:board > boat:row > boat:land > boat:farewell > boat:jumpWait > boat:board > boat:row > boat:fishAsk > boat:fCast > boat:throwWait > boat:cast > boat:float > boat:bite > boat:fight > boat:reel > boat:caught > boat:row > boat:fishAsk > boat:fCast > boat:throwWait > boat:cast > boat:float > boat:bite > boat:fight > boat:reel > boat:caught > boat:row > boat:land > merchant:ask > merchant:choose > merchant:give > merchant:walk > merchant:open > merchant:done > duel:enter > duel:face > duel:win > jet:find > jet:pick > jet:hold > jet:put > jet:empty > jet:fuelPick > jet:fuelPour > jet:wear > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:hover > jet:land > jet:drop > rope:wait > rope:hang > rope:land > rope:done > gust:storm > gust:calm > gust:back > gust:done > lift:atRock > lift:lifting > lift:carry > lift:atTarget > lift:placing > lift:climb > lift:onRock > lift:jumping > mud:sink > mud:helpWait > mud:help > mud:come > mud:ready > mud:throw > mud:fly > mud:dangle > mud:caught > mud:tug > mud:pull > mud:thanks > cart:watch > cart:ask > cart:yesWait > cart:nod > cart:step > cart:count > cart:push > cart:count > cart:push > cart:count > cart:push > cart:kidIn > cart:jumpWait > cart:board > cart:ride > cart:roll > cart:out > cart:kidOut > cart:five > cart:thanks > cart:byeK > ride:mount > ride:takeoff > ride:fly > ride:land > ride:leave"
+  "score": 650,
+  "hash": 3362242523,
+  "phases": "boat:step > boat:wait > boat:push > boat:friendIn > boat:jumpWait > boat:board > boat:row > boat:land > boat:farewell > rope:wait > rope:hang > rope:land > rope:done > mud:sink > mud:helpWait > mud:help > mud:come > mud:ready > mud:throw > mud:fly > mud:dangle > mud:caught > mud:tug > mud:pull > mud:thanks > jet:find > jet:pick > jet:hold > jet:put > jet:empty > jet:fuelPick > jet:fuelPour > jet:wear > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:hover > jet:land > jet:drop > lift:atRock > lift:lifting > ride:mount > ride:takeoff > ride:fly > ride:land > ride:leave > gust:storm > gust:calm > gust:back > gust:done > duel:enter > duel:face > duel:win > gust:storm > gust:calm > gust:back > gust:done > cart:watch > cart:ask > cart:yesWait > cart:nod > cart:step > cart:count > cart:push > cart:count > cart:push > cart:count > cart:push > cart:kidIn > cart:jumpWait > cart:board > cart:ride > cart:roll > cart:out > cart:kidOut > cart:five > cart:thanks > cart:byeK > jet:find > jet:pick > jet:hold > jet:put > jet:empty > jet:fuelPick > jet:fuelPour > jet:wear > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:hover > jet:land > jet:drop > merchant:ask > merchant:choose > merchant:give > merchant:walk > merchant:open > merchant:done > ride:mount > ride:takeoff > ride:fly > ride:land > ride:leave > lift:atRock > lift:lifting > lift:carry > lift:atTarget > lift:placing > lift:climb > lift:onRock > lift:jumping > mud:sink > mud:helpWait > mud:help > mud:come > mud:ready > mud:throw > mud:fly > mud:dangle > mud:caught > mud:tug > mud:pull > mud:thanks > duel:enter > duel:face > duel:win > rope:wait > rope:hang > rope:land > rope:done"
  },
- "journey 29+2 / hard": {
+ "journey 30+2 / hard": {
   "state": "play",
-  "station": 31,
-  "sec": 445.77,
+  "station": 32,
+  "sec": 568.53,
   "hits": 0,
-  "score": 621,
-  "hash": 2182468144,
-  "phases": "lift:atRock > lift:lifting > boat:jumpWait > boat:board > boat:row > boat:fishAsk > boat:fCast > boat:throwWait > boat:cast > boat:float > boat:bite > boat:fight > boat:reel > boat:caught > boat:row > boat:fishAsk > boat:fCast > boat:throwWait > boat:cast > boat:float > boat:bite > boat:fight > boat:reel > boat:caught > boat:row > boat:land > gust:storm > gust:calm > gust:back > gust:done > mud:sink > mud:helpWait > mud:help > mud:come > mud:ready > mud:throw > mud:fly > mud:dangle > mud:caught > mud:tug > mud:pull > mud:thanks > rope:wait > rope:hang > rope:land > rope:done > duel:enter > duel:face > duel:win > ride:mount > ride:takeoff > ride:fly > ride:land > ride:leave > rope:wait > rope:hang > rope:land > rope:done > boat:step > boat:wait > boat:push > boat:friendIn > boat:jumpWait > boat:board > boat:row > boat:land > boat:farewell > duel:enter > duel:face > duel:win > ride:mount > ride:takeoff > ride:fly > ride:land > ride:leave > jet:find > jet:pick > jet:hold > jet:put > jet:empty > jet:fuelPick > jet:fuelPour > jet:wear > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:hover > jet:land > jet:drop > boat:jumpWait > boat:board > boat:row > boat:fishAsk > boat:fCast > boat:throwWait > boat:cast > boat:float > boat:bite > boat:fight > boat:reel > boat:caught > boat:row > boat:fishAsk > boat:fCast > boat:throwWait > boat:cast > boat:float > boat:bite > boat:fight > boat:reel > boat:caught > boat:row > boat:land > gust:storm > gust:calm > gust:back > gust:done > merchant:ask > merchant:choose > merchant:give > merchant:walk > merchant:open > merchant:done > lift:atRock > lift:lifting > lift:carry > lift:atTarget > lift:placing > lift:climb > lift:onRock > lift:jumping"
+  "score": 711,
+  "hash": 2866469192,
+  "phases": "boat:step > boat:wait > boat:push > boat:friendIn > boat:jumpWait > boat:board > boat:row > boat:land > boat:farewell > rope:wait > rope:hang > rope:land > rope:done > mud:sink > mud:helpWait > mud:help > mud:come > mud:ready > mud:throw > mud:fly > mud:dangle > mud:caught > mud:tug > mud:pull > mud:thanks > jet:find > jet:pick > jet:hold > jet:put > jet:empty > jet:fuelPick > jet:fuelPour > jet:wear > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:hover > jet:land > jet:drop > lift:atRock > lift:lifting > ride:mount > ride:takeoff > ride:fly > ride:land > ride:leave > gust:storm > gust:calm > gust:back > gust:done > duel:enter > duel:face > duel:win > boat:jumpWait > boat:board > boat:row > boat:fishAsk > boat:fCast > boat:throwWait > boat:cast > boat:float > boat:bite > boat:fight > boat:reel > boat:caught > boat:row > boat:fishAsk > boat:fCast > boat:throwWait > boat:cast > boat:float > boat:bite > boat:fight > boat:reel > boat:caught > boat:row > boat:land > jet:find > jet:pick > jet:hold > jet:put > jet:empty > jet:fuelPick > jet:fuelPour > jet:wear > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:hover > jet:land > jet:drop > rope:wait > rope:hang > rope:land > rope:done > cart:watch > cart:ask > cart:yesWait > cart:nod > cart:step > cart:count > cart:push > cart:count > cart:push > cart:count > cart:push > cart:kidIn > cart:jumpWait > cart:board > cart:ride > cart:roll > cart:out > cart:kidOut > cart:five > cart:thanks > cart:byeK > boat:step > boat:wait > boat:push > boat:friendIn > boat:jumpWait > boat:board > boat:row > boat:land > boat:farewell > duel:enter > duel:face > duel:win > merchant:ask > merchant:choose > merchant:give > merchant:walk > merchant:open > merchant:done > mud:sink > mud:helpWait > mud:help > mud:come > mud:ready > mud:throw > mud:fly > mud:dangle > mud:caught > mud:tug > mud:pull > mud:thanks > lift:atRock > lift:lifting > lift:carry > lift:atTarget > lift:placing > lift:climb > lift:onRock > lift:jumping > gust:storm > gust:calm > gust:back > gust:done > ride:mount > ride:takeoff > ride:fly > ride:land > ride:leave"
  },
- "journey 56+1 / easy": {
+ "journey 57+1 / easy": {
   "state": "play",
-  "station": 57,
+  "station": 58,
   "sec": 269.32,
   "hits": 0,
-  "score": 611,
-  "hash": 1170723856,
+  "score": 641,
+  "hash": 680869012,
   "phases": "boat:step > boat:wait > boat:push > boat:friendIn > boat:jumpWait > boat:board > boat:row > boat:land > boat:farewell > ride:mount > ride:takeoff > ride:fly > ride:land > ride:leave > mud:sink > mud:helpWait > mud:help > mud:come > mud:ready > mud:throw > mud:fly > mud:dangle > mud:caught > mud:tug > mud:pull > mud:thanks > rope:wait > rope:hang > rope:land > rope:done > cart:watch > cart:ask > cart:yesWait > cart:nod > cart:step > cart:count > cart:push > cart:count > cart:push > cart:count > cart:push > cart:kidIn > cart:jumpWait > cart:board > cart:ride > cart:roll > cart:out > cart:kidOut > cart:five > cart:thanks > cart:byeK > duel:enter > duel:face > duel:win > lift:atRock > lift:lifting > gust:storm > gust:calm > gust:back > gust:done"
  },
- "journey 56+1 / medium": {
+ "journey 57+1 / medium": {
   "state": "play",
-  "station": 57,
+  "station": 58,
   "sec": 234.27,
   "hits": 0,
-  "score": 554,
-  "hash": 2178863524,
+  "score": 581,
+  "hash": 2054044760,
   "phases": "boat:step > boat:wait > boat:push > boat:friendIn > boat:jumpWait > boat:board > boat:row > boat:land > boat:farewell > ride:mount > ride:takeoff > ride:fly > ride:land > ride:leave > mud:sink > mud:helpWait > mud:help > mud:come > mud:ready > mud:throw > mud:fly > mud:dangle > mud:caught > mud:tug > mud:pull > mud:thanks > rope:wait > rope:hang > rope:land > rope:done > cart:watch > cart:ask > cart:yesWait > cart:nod > cart:step > cart:count > cart:push > cart:count > cart:push > cart:count > cart:push > cart:kidIn > cart:jumpWait > cart:board > cart:ride > cart:roll > cart:out > cart:kidOut > cart:five > cart:thanks > cart:byeK > duel:enter > duel:face > duel:win > lift:atRock > lift:lifting > gust:storm > gust:calm > gust:back > gust:done"
  },
- "journey 56+1 / hard": {
+ "journey 57+1 / hard": {
   "state": "play",
-  "station": 57,
+  "station": 58,
   "sec": 223.17,
   "hits": 0,
-  "score": 554,
-  "hash": 2846256567,
+  "score": 581,
+  "hash": 265883531,
   "phases": "boat:step > boat:wait > boat:push > boat:friendIn > boat:jumpWait > boat:board > boat:row > boat:land > boat:farewell > ride:mount > ride:takeoff > ride:fly > ride:land > ride:leave > mud:sink > mud:helpWait > mud:help > mud:come > mud:ready > mud:throw > mud:fly > mud:dangle > mud:caught > mud:tug > mud:pull > mud:thanks > rope:wait > rope:hang > rope:land > rope:done > cart:watch > cart:ask > cart:yesWait > cart:nod > cart:step > cart:count > cart:push > cart:count > cart:push > cart:count > cart:push > cart:kidIn > cart:jumpWait > cart:board > cart:ride > cart:roll > cart:out > cart:kidOut > cart:five > cart:thanks > cart:byeK > duel:enter > duel:face > duel:win > lift:atRock > lift:lifting > gust:storm > gust:calm > gust:back > gust:done"
  },
  "journey last / easy": {
   "state": "play",
-  "station": 59,
+  "station": 60,
   "sec": 360,
   "hits": 0,
-  "score": 663,
-  "hash": 3856914828,
+  "score": 694,
+  "hash": 2844084496,
   "phases": "boat:step > boat:wait > boat:push > boat:friendIn > boat:jumpWait > boat:board > boat:row > boat:land > boat:farewell > ride:mount > ride:takeoff > ride:fly > ride:land > ride:leave > mud:sink > mud:helpWait > mud:help > mud:come > mud:ready > mud:throw > mud:fly > mud:dangle > mud:caught > mud:tug > mud:pull > mud:thanks > rope:wait > rope:hang > rope:land > rope:done > cart:watch > cart:ask > cart:yesWait > cart:nod > cart:step > cart:count > cart:push > cart:count > cart:push > cart:count > cart:push > cart:kidIn > cart:jumpWait > cart:board > cart:ride > cart:roll > cart:out > cart:kidOut > cart:five > cart:thanks > cart:byeK > duel:enter > duel:face > duel:win > lift:atRock > lift:lifting > gust:storm > gust:calm > gust:back > gust:done > jet:find > jet:pick > jet:hold > jet:put > jet:empty > jet:fuelPick > jet:fuelPour > jet:wear > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly"
  },
  "journey last / hard": {
   "state": "play",
-  "station": 59,
+  "station": 60,
   "sec": 360,
   "hits": 0,
-  "score": 690,
-  "hash": 3917724620,
+  "score": 722,
+  "hash": 3841279768,
   "phases": "boat:step > boat:wait > boat:push > boat:friendIn > boat:jumpWait > boat:board > boat:row > boat:land > boat:farewell > ride:mount > ride:takeoff > ride:fly > ride:land > ride:leave > mud:sink > mud:helpWait > mud:help > mud:come > mud:ready > mud:throw > mud:fly > mud:dangle > mud:caught > mud:tug > mud:pull > mud:thanks > rope:wait > rope:hang > rope:land > rope:done > cart:watch > cart:ask > cart:yesWait > cart:nod > cart:step > cart:count > cart:push > cart:count > cart:push > cart:count > cart:push > cart:kidIn > cart:jumpWait > cart:board > cart:ride > cart:roll > cart:out > cart:kidOut > cart:five > cart:thanks > cart:byeK > duel:enter > duel:face > duel:win > lift:atRock > lift:lifting > gust:storm > gust:calm > gust:back > gust:done > jet:find > jet:pick > jet:hold > jet:put > jet:empty > jet:fuelPick > jet:fuelPour > jet:wear > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:perchDown > jet:perch > jet:pFuel > jet:pPour > jet:pReady > jet:take > jet:fly > jet:hover > jet:land > jet:drop > merchant:ask > merchant:choose > merchant:give > merchant:walk > merchant:open > merchant:done > boat:jumpWait > boat:board > boat:row > boat:fishAsk > boat:fCast > boat:throwWait > boat:cast > boat:float > boat:bite > boat:fight > boat:reel > boat:caught > boat:row"
  },
  "listen / JUMP": {
@@ -1962,6 +1986,9 @@
   "words": "blue, green, red"
  },
  "listen / PONY": {
+  "words": "catch, down, jump, kick, pick up, put down, run, stop, throw"
+ },
+ "listen / MONKEY": {
   "words": "catch, down, jump, kick, pick up, put down, run, stop, throw"
  },
  "listen / journey": {
@@ -2654,17 +2681,27 @@
  },
  "pixels intro / PONY": {
   "frames": 60,
-  "pix": 2929802115,
+  "pix": 4109327263,
   "err": null
  },
  "pixels / PONY": {
-  "frames": 92,
-  "pix": 2673598969,
+  "frames": 98,
+  "pix": 4221790195,
+  "err": null
+ },
+ "pixels intro / MONKEY": {
+  "frames": 80,
+  "pix": 2862591561,
+  "err": null
+ },
+ "pixels / MONKEY": {
+  "frames": 125,
+  "pix": 1611374942,
   "err": null
  },
  "pixels / journey last": {
   "frames": 720,
-  "pix": 1300375317,
+  "pix": 3497227338,
   "err": null
  },
  "intro / JUMP": {
@@ -3698,15 +3735,30 @@
   "sec": 30.02,
   "hash": 4071933797,
   "banners": "The pony is hungry! Say PICK UP! | Ready? Press START",
-  "said": "friend: the pony is hungry! | friend: shake, shake! | friend: i pick up the apple! | friend: shake, shake! | friend: your turn! say pick up! | friend: yes! well done! | pick up | friend: shake, shake! | friend: another one! | friend: wow, you are fast! | pick up | friend: shake, shake! | friend: what do we say? | friend: super ninja! | pick up | friend: the pony is happy! let’s ride!",
+  "said": "friend: i'll shake the tree, and you pick up the apples! | friend: pick up! | friend: yes! | pick up | friend: great! | pick up | friend: yes! | pick up",
   "phases": ""
  },
  "tap / PONY": {
   "end": "PONY – done!",
-  "sec": 47.38,
+  "sec": 49.88,
   "hits": 0,
   "score": 1,
-  "hash": 2349844798,
+  "hash": 915556503,
+  "phases": ""
+ },
+ "intro / MONKEY": {
+  "sec": 40.02,
+  "hash": 853952325,
+  "banners": "Chase the monkeys away! Say DOWN, PICK UP, THROW | Ready? Press START",
+  "said": "friend: ouch! hey, stop doing that! | friend: down! | friend: pick up! | friend: throw! | friend: down! | down | down | pick up | throw | friend: great! | friend: down! | down | down | pick up | throw | friend: yes! | friend: down! | down | down | pick up | throw | friend: great! | monkey: laugh",
+  "phases": ""
+ },
+ "tap / MONKEY": {
+  "end": "MONKEY – done!",
+  "sec": 64.88,
+  "hits": 0,
+  "score": 1,
+  "hash": 1220218078,
   "phases": ""
  }
 }
